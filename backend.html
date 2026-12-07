@@ -612,7 +612,7 @@
               <div class="criterion"><strong>개인 사용자 기능</strong><p>반려동물 프로필, 제품 정보, 급여량, 식단 조합을 저장하고 영양 기준과 비교해 칼로리·주요 영양소 구성을 확인하는 흐름을 구현했습니다.</p></div>
               <div class="criterion"><strong>보호소 운영</strong><p>Next.js Route Handlers와 Neon PostgreSQL을 기반으로 로스터, 급여 기록, 재고, 예산 데이터를 연결했습니다. revision 값을 함께 저장해 여러 운영자가 동시에 수정할 때 충돌을 감지하고 최신 상태를 다시 확인하도록 했습니다.</p></div>
               <div class="criterion"><strong>API·데이터 구조</strong><p>FastAPI 인증·제품·식단·영양 분석 API와 SQLite/PostgreSQL 저장 구조를 구성하고, Spring Boot에서도 확장할 수 있도록 도메인·서비스 경계를 분리했습니다.</p></div>
-              <div class="criterion"><strong>클라이언트 확장</strong><p>React/Vite 웹을 기준으로 Electron 데스크톱과 Capacitor Android 배포로 확장해 동일한 서비스 흐름을 여러 실행 환경에서 사용할 수 있도록 했습니다.</p></div>
+              <div class="criterion"><strong>클라이언트 확장</strong><p>React/Vite 웹을 기준으로 Electron 데스크톱과 Capacitor Android 배포로 확장했습니다. 웹 기능 안내는 실제 화면 요소에 붙는 마스코트 대화형 안내로 구성하고, 한국어·영어·일본어 문구와 음성 안내를 제공합니다. 음성 생성이 지연되면 브라우저 음성으로 전환해 안내 흐름이 멈추지 않도록 처리했습니다.</p></div>
               <div class="criterion"><strong>검증·안전성</strong><p>백엔드 단위·API 테스트 63개와 프런트엔드 프로덕션 빌드로 주요 흐름을 확인했습니다. 영양 기준과 제품 데이터는 데모 범위임을 표시하고 의료 판단을 대체하지 않는다는 한계를 문서화했습니다.</p></div>
             </div>
             <div class="evidence-list" aria-label="PetBalance 증거 파일">
@@ -622,6 +622,8 @@
               <a href="https://github.com/nadanaya/petbalance/tree/main/frontend/src">React Frontend</a>
               <a href="https://github.com/nadanaya/petbalance/tree/main/tests">Backend Tests</a>
               <a href="https://github.com/nadanaya/petbalance/tree/main/docs">문서·결정 로그</a>
+              <a href="https://github.com/WooAeyoung/Frontend/pull/40">기능 안내 개선 PR #40</a>
+              <a href="https://github.com/WooAeyoung/Frontend/actions/runs/47679288042">음성 안내 배포 확인</a>
             </div>
               </div>
             </div>
